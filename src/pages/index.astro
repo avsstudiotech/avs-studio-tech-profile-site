@@ -1,0 +1,287 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="AVS Studio | Mobile App & Samsung Galaxy Development Firm"
+  description="AVS Studio is a mobile app development firm building reliable Android, Samsung Galaxy, and cross-platform applications."
+>
+  <section class="hero">
+    <div class="container hero-inner">
+      <span class="badge">Mobile App Development Firm</span>
+      <h1>Engineering Reliable Apps for Android &amp; Samsung Galaxy</h1>
+      <p class="lead">
+        AVS Studio designs, builds, and publishes consumer and utility mobile applications
+        with a focus on One UI compatibility, performance, and strict data privacy.
+      </p>
+      <div class="hero-actions">
+        <a href="#apps" class="btn btn-primary">Explore Our Apps</a>
+        <a href="#contact" class="btn btn-secondary">Contact &amp; Support</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <div class="section-head">
+        <h2>Core Capabilities</h2>
+        <p>End-to-end mobile product engineering from architecture to store compliance.</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <h3>Native Android &amp; Kotlin</h3>
+          <p>
+            Modern Jetpack Compose interfaces, background-safe architecture, and low-latency
+            performance across Android phones and tablets.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Samsung Galaxy Optimization</h3>
+          <p>
+            Tailored layouts for Galaxy foldables, tablets, and One UI guidelines, ensuring
+            seamless Galaxy Store review compliance.
+          </p>
+        </article>
+        <article class="card">
+          <h3>Privacy &amp; Security First</h3>
+          <p>
+            Minimal permissions, encrypted local storage, transparent data practices, and
+            full adherence to global mobile store policies.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="apps" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <h2>Applications &amp; Studio Focus</h2>
+        <p>Software crafted for everyday productivity, utilities, and mobile-first workflows.</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">Android &amp; Galaxy Store</span>
+          <h3>Utility &amp; Productivity Suite</h3>
+          <p>
+            Lightweight, ad-respectful mobile tools engineered for fast startup, offline
+            reliability, and clean One UI ergonomics.
+          </p>
+        </article>
+        <article class="card">
+          <span class="tag">Custom Engineering</span>
+          <h3>Enterprise &amp; Partner Apps</h3>
+          <p>
+            Dedicated mobile application development, store publishing readiness, and
+            long-term maintenance for growing digital brands.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container contact-box">
+      <div>
+        <h2>Developer Support &amp; Inquiries</h2>
+        <p>
+          For app support, Samsung Galaxy Store inquiries, or partnership requests, reach
+          our engineering and support team directly.
+        </p>
+      </div>
+      <div class="contact-details">
+        <div>
+          <span class="label">Support Email</span>
+          <a href="mailto:support@avsstudio.tech">support@avsstudio.tech</a>
+        </div>
+        <div>
+          <span class="label">General &amp; Business</span>
+          <a href="mailto:contact@avsstudio.tech">contact@avsstudio.tech</a>
+        </div>
+        <div>
+          <span class="label">Official Website</span>
+          <span>https://avsstudio.tech</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</Layout>
+
+<style>
+  .hero {
+    padding: 5.5rem 0 4rem;
+    background: radial-gradient(circle at top center, rgba(56, 189, 248, 0.14), transparent 55%);
+  }
+
+  .hero-inner {
+    max-width: 780px;
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 0.35rem 0.8rem;
+    border-radius: 999px;
+    background: rgba(56, 189, 248, 0.12);
+    border: 1px solid rgba(56, 189, 248, 0.35);
+    color: var(--accent);
+    font-size: 0.82rem;
+    font-weight: 600;
+    margin-bottom: 1.25rem;
+  }
+
+  h1 {
+    font-size: clamp(2.1rem, 4.5vw, 3.35rem);
+    line-height: 1.12;
+    letter-spacing: -0.03em;
+    margin: 0 0 1.15rem;
+  }
+
+  .lead {
+    font-size: 1.12rem;
+    color: var(--muted);
+    margin: 0 0 2rem;
+    max-width: 60ch;
+  }
+
+  .hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.9rem;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.78rem 1.35rem;
+    border-radius: 10px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+
+  .btn:hover {
+    transform: translateY(-1px);
+  }
+
+  .btn-primary {
+    background: linear-gradient(135deg, var(--accent), var(--accent-2));
+    color: #070b14;
+  }
+
+  .btn-secondary {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    color: var(--text);
+  }
+
+  .section {
+    padding: 4rem 0;
+  }
+
+  .section-alt {
+    background: rgba(15, 23, 42, 0.45);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .section-head {
+    margin-bottom: 2rem;
+  }
+
+  .section-head h2 {
+    font-size: 1.75rem;
+    margin: 0 0 0.4rem;
+    letter-spacing: -0.02em;
+  }
+
+  .section-head p {
+    color: var(--muted);
+    margin: 0;
+  }
+
+  .grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .grid-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem;
+  }
+
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 1.5rem;
+  }
+
+  .card h3 {
+    margin: 0 0 0.6rem;
+    font-size: 1.12rem;
+  }
+
+  .card p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 0.95rem;
+  }
+
+  .tag {
+    display: inline-block;
+    font-size: 0.76rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin-bottom: 0.6rem;
+  }
+
+  .contact-box {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 2rem;
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 2rem;
+    align-items: center;
+  }
+
+  .contact-box h2 {
+    margin: 0 0 0.6rem;
+    font-size: 1.5rem;
+  }
+
+  .contact-box p {
+    margin: 0;
+    color: var(--muted);
+  }
+
+  .contact-details {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .contact-details .label {
+    display: block;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+
+  .contact-details a {
+    color: var(--accent);
+    font-weight: 600;
+  }
+
+  @media (max-width: 860px) {
+    .grid-3,
+    .grid-2,
+    .contact-box {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
